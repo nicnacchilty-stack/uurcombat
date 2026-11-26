@@ -1,0 +1,6 @@
+elytra-mace:
+  enabled: true
+  damage-reduction: 0.40
+  cooldown-seconds: 10
+  notify-player: true
+  message: '&5&lUUR &8» &cElytra mace damage reduced!'

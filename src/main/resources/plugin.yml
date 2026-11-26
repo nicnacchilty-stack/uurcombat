@@ -1,0 +1,13 @@
+name: UURCombat
+version: 1.0.0
+main: uk.uur.combat.UURCombat
+api-version: '1.21.11'
+commands:
+  uurcombat:
+    permission: uurcombat.admin
+    usage: /uurcombat <reload|status>
+permissions:
+  uurcombat.admin:
+    default: op
+  uurcombat.bypass:
+    default: false
